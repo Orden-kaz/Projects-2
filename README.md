@@ -3,7 +3,7 @@
 
 **Course:** SDS 307 · Modern Regression Analysis · Fall 2026  
 **Project Type:** Individual Project  
-**Notebook:** [book_circulation_analysis.ipynb](./Untitled13.ipynb) *(Tip: Rename your Colab file to `book_circulation_analysis.ipynb` before uploading)*  
+**Notebook**: [book_circulation_analysis.ipynb](./book_circulation_analysis_ipynb.ipynb)
 **Dataset:** 10,002 scraped Russian book editions ([`loveread_books_data.csv`](./loveread_books_data.csv)) → 8,593 valid records after cleaning ([`loveread_books_cleaned.csv`](./loveread_books_cleaned.csv))
 **Question:**
  What factors—such as book age, page count, title length, and publisher—are associated with higher print circulation on LoveRead?
