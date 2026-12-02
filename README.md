@@ -156,3 +156,9 @@ All hypotheses were evaluated on log-transformed circulation using two-sample t-
 - **Turning raw scraped text into regression-ready variables:** Real-world web data rarely comes in clean numeric columns. Stripping Russian text units (`"стр."`, `"экз."`, `"г"`) and deciding when to drop incomplete rows versus impute values taught me how data cleaning choices directly shape downstream statistical reliability.
 - **Why log transformations matter in regression:** Modeling raw print circulation produced distorted estimates due to multi-million-copy outliers. Applying a natural log transformation stabilized the variance and allowed me to interpret regression coefficients cleanly as percentage changes.
 - **Communicating statistics in plain words:** Rather than just reporting $t$-statistics and $R^2$ values, framing findings around real publishing trends (such as declining average print runs over time and publisher market share) makes technical results immediately understandable to any reader.
+## Graph
+## EDA Visualization
+![EDA Visualization Slide](eda_visualization_slide.png)
+
+## Model Comparison Results
+![Model Comparison Slide](model_comparison_slide.png)
